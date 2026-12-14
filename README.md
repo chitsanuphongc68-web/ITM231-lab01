@@ -133,8 +133,8 @@
 
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
-- **ลิงก์ Repository:** <https://github.com/[ชื่อผู้ใช้]/itm231-lab01>
-- **จำนวน commit:** ...
+- **ลิงก์ Repository:** <https://github.com/chitsanuphongc68-web/itm231_lab01>
+- **จำนวน commit:** 2
 
 ผลจาก `git log --oneline`:
 
